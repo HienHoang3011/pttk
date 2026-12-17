@@ -1,0 +1,1468 @@
+{
+ "CartService": {
+  "module": "application.service.CartService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "getCart": [
+    "customerId"
+   ],
+   "addItem": [
+    "customerId",
+    "variantId",
+    "quantity"
+   ],
+   "updateQuantity": [
+    "customerId",
+    "variantId",
+    "quantity"
+   ],
+   "removeItem": [
+    "customerId",
+    "variantId"
+   ]
+  }
+ },
+ "CatalogueService": {
+  "module": "application.service.CatalogueService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "submitShop": [
+    "sellerId",
+    "shop"
+   ],
+   "saveRevision": [
+    "sellerId",
+    "revision"
+   ],
+   "submitRevision": [
+    "sellerId",
+    "revisionId"
+   ]
+  }
+ },
+ "CheckoutOutcome": {
+  "module": "application.service.CheckoutOutcome",
+  "base": "object",
+  "attributes": [
+   "checkoutRef",
+   "status",
+   "order",
+   "payment"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "CheckoutRequest": {
+  "module": "application.service.CheckoutRequest",
+  "base": "object",
+  "attributes": [
+   "cartId",
+   "shopId",
+   "requestReference",
+   "expectedTotal",
+   "address",
+   "receiverName",
+   "receiverPhone"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "CheckoutService": {
+  "module": "application.service.CheckoutService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "beginCheckout": [
+    "customerId",
+    "request"
+   ],
+   "getCheckout": [
+    "customerId",
+    "checkoutRef"
+   ],
+   "confirmCheckout": [
+    "result"
+   ],
+   "releaseExpiredHold": [
+    "reservationId",
+    "at"
+   ]
+  }
+ },
+ "GuidanceAnswer": {
+  "module": "application.service.GuidanceAnswer",
+  "base": "object",
+  "attributes": [
+   "text",
+   "sourceReferences",
+   "status"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "InventoryService": {
+  "module": "application.service.InventoryService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "updateStock": [
+    "sellerId",
+    "variantId",
+    "saleableQty"
+   ]
+  }
+ },
+ "ModerationService": {
+  "module": "application.service.ModerationService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "reviewShop": [
+    "staffId",
+    "shopId",
+    "decision",
+    "reason"
+   ],
+   "reviewRevision": [
+    "staffId",
+    "revisionId",
+    "decision",
+    "reason"
+   ],
+   "suspendProduct": [
+    "staffId",
+    "productId",
+    "reason"
+   ]
+  }
+ },
+ "OrderService": {
+  "module": "application.service.OrderService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "viewOrder": [
+    "customerId",
+    "orderCode"
+   ],
+   "listShopOrders": [
+    "sellerId",
+    "shopId"
+   ],
+   "startProcessing": [
+    "sellerId",
+    "orderId"
+   ],
+   "completeOrder": [
+    "sellerId",
+    "orderId"
+   ],
+   "cancelBeforeProcessing": [
+    "orderId"
+   ]
+  }
+ },
+ "ParsedQuery": {
+  "module": "application.service.ParsedQuery",
+  "base": "object",
+  "attributes": [
+   "keywords",
+   "categoryId",
+   "productKind",
+   "minPrice",
+   "maxPrice",
+   "kindFilters"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "PaymentService": {
+  "module": "application.service.PaymentService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "startPayment": [
+    "customerId",
+    "checkoutRef",
+    "method"
+   ],
+   "handleProviderResult": [
+    "payload",
+    "signature"
+   ]
+  }
+ },
+ "ProductInformationService": {
+  "module": "application.service.ProductInformationService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "answer": [
+    "productId",
+    "question"
+   ]
+  }
+ },
+ "QueryUnderstanding": {
+  "module": "application.service.QueryUnderstanding",
+  "base": "object",
+  "attributes": [
+   "aliasTable"
+  ],
+  "associations": [],
+  "operations": {
+   "parse": [
+    "text",
+    "filters"
+   ]
+  }
+ },
+ "ReportQuery": {
+  "module": "application.service.ReportQuery",
+  "base": "object",
+  "attributes": [
+   "fromDate",
+   "toDate",
+   "shopId"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "ReportResult": {
+  "module": "application.service.ReportResult",
+  "base": "object",
+  "attributes": [
+   "orderCount",
+   "completedSales",
+   "appliedPaymentTotal",
+   "unappliedVerifiedTotal"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "ReportingService": {
+  "module": "application.service.ReportingService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "buildReport": [
+    "staffId",
+    "query"
+   ],
+   "exportReport": [
+    "staffId",
+    "query"
+   ]
+  }
+ },
+ "SearchResult": {
+  "module": "application.service.SearchResult",
+  "base": "object",
+  "attributes": [
+   "products",
+   "status",
+   "keywordFallback"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "SearchService": {
+  "module": "application.service.SearchService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "searchText": [
+    "text",
+    "filters"
+   ],
+   "searchImage": [
+    "imageFile",
+    "filters"
+   ],
+   "transcribe": [
+    "audioFile"
+   ],
+   "viewProduct": [
+    "productId"
+   ],
+   "listCategories": [],
+   "buildIndex": []
+  }
+ },
+ "SupportRequest": {
+  "module": "application.service.SupportRequest",
+  "base": "object",
+  "attributes": [
+   "reason",
+   "evidenceReference"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "SupportService": {
+  "module": "application.service.SupportService",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "openCase": [
+    "customerId",
+    "orderId",
+    "input"
+   ],
+   "respond": [
+    "sellerId",
+    "caseId",
+    "response"
+   ],
+   "decide": [
+    "staffId",
+    "caseId",
+    "decision"
+   ],
+   "submitFeedback": [
+    "customerId",
+    "itemId",
+    "rating",
+    "comment"
+   ]
+  }
+ },
+ "Account": {
+  "module": "domain.Account",
+  "base": "object",
+  "attributes": [
+   "accountId",
+   "email",
+   "displayName",
+   "phoneNumber",
+   "status"
+  ],
+  "associations": [
+   "staff_account",
+   "seller",
+   "customer"
+  ],
+  "operations": {
+   "isActive": []
+  }
+ },
+ "BookProduct": {
+  "module": "domain.BookProduct",
+  "base": "Product",
+  "attributes": [
+   "isbn",
+   "author",
+   "publisher",
+   "pageCount",
+   "language",
+   "edition"
+  ],
+  "associations": [],
+  "operations": {
+   "specifications": []
+  }
+ },
+ "Cart": {
+  "module": "domain.Cart",
+  "base": "object",
+  "attributes": [
+   "cartId",
+   "sessionKey",
+   "isActive",
+   "createdAt",
+   "updatedAt"
+  ],
+  "associations": [
+   "customer",
+   "stock_reservation",
+   "items"
+  ],
+  "operations": {
+   "addItem": [
+    "variant",
+    "quantity"
+   ],
+   "updateQuantity": [
+    "variantId",
+    "quantity"
+   ],
+   "removeItem": [
+    "variantId"
+   ],
+   "itemsOfShop": [
+    "shopId"
+   ],
+   "shopSubtotal": [
+    "shopId"
+   ],
+   "removePurchasedQuantity": [
+    "variantId",
+    "quantity"
+   ]
+  }
+ },
+ "CartItem": {
+  "module": "domain.CartItem",
+  "base": "object",
+  "attributes": [
+   "cartItemId",
+   "quantity"
+  ],
+  "associations": [
+   "cart",
+   "product_variant"
+  ],
+  "operations": {
+   "changeQuantity": [
+    "quantity"
+   ],
+   "lineAmount": []
+  }
+ },
+ "Category": {
+  "module": "domain.Category",
+  "base": "object",
+  "attributes": [
+   "categoryId",
+   "slug",
+   "name"
+  ],
+  "associations": [
+   "products"
+  ],
+  "operations": {}
+ },
+ "Customer": {
+  "module": "domain.Customer",
+  "base": "object",
+  "attributes": [
+   "customerId",
+   "name",
+   "email",
+   "phone",
+   "defaultAddress",
+   "status"
+  ],
+  "associations": [
+   "account",
+   "stock_reservation",
+   "cart",
+   "orders"
+  ],
+  "operations": {
+   "isActive": []
+  }
+ },
+ "ElectronicsProduct": {
+  "module": "domain.ElectronicsProduct",
+  "base": "Product",
+  "attributes": [
+   "brand",
+   "model",
+   "warrantyMonths",
+   "compatibility"
+  ],
+  "associations": [],
+  "operations": {
+   "specifications": []
+  }
+ },
+ "FurnitureProduct": {
+  "module": "domain.FurnitureProduct",
+  "base": "Product",
+  "attributes": [
+   "material",
+   "widthCm",
+   "depthCm",
+   "heightCm",
+   "weightKg",
+   "assemblyRequired",
+   "finish",
+   "assemblyRequirements"
+  ],
+  "associations": [],
+  "operations": {
+   "specifications": []
+  }
+ },
+ "Order": {
+  "module": "domain.Order",
+  "base": "object",
+  "attributes": [
+   "orderId",
+   "orderCode",
+   "requestReference",
+   "createdAt",
+   "status",
+   "total",
+   "addressSnapshot",
+   "receiverName",
+   "receiverPhone"
+  ],
+  "associations": [
+   "customer",
+   "shop",
+   "stock_reservation",
+   "items",
+   "payments",
+   "supportCases"
+  ],
+  "operations": {
+   "addItemFromReservation": [
+    "item"
+   ],
+   "calculateTotal": [],
+   "startProcessing": [],
+   "complete": [],
+   "cancel": []
+  }
+ },
+ "OrderItem": {
+  "module": "domain.OrderItem",
+  "base": "object",
+  "attributes": [
+   "orderItemId",
+   "skuSnapshot",
+   "nameSnapshot",
+   "quantity",
+   "unitPrice"
+  ],
+  "associations": [
+   "order",
+   "product_variant",
+   "reservation_item",
+   "productFeedback"
+  ],
+  "operations": {
+   "lineAmount": []
+  }
+ },
+ "Payment": {
+  "module": "domain.Payment",
+  "base": "object",
+  "attributes": [
+   "paymentId",
+   "method",
+   "amount",
+   "status",
+   "providerReference",
+   "updatedAt"
+  ],
+  "associations": [
+   "order",
+   "stock_reservation"
+  ],
+  "operations": {
+   "recordVerifiedResult": [
+    "status",
+    "reference",
+    "amount",
+    "at"
+   ],
+   "isApplied": [],
+   "linkOrder": [
+    "order"
+   ]
+  }
+ },
+ "PlantProduct": {
+  "module": "domain.PlantProduct",
+  "base": "Product",
+  "attributes": [
+   "plantType",
+   "lighRequirement",
+   "waterFrequency",
+   "careLevel",
+   "expectedHeight"
+  ],
+  "associations": [],
+  "operations": {
+   "specifications": []
+  }
+ },
+ "Product": {
+  "module": "domain.Product",
+  "base": "object",
+  "attributes": [
+   "productId",
+   "name",
+   "description",
+   "productKind",
+   "published"
+  ],
+  "associations": [
+   "shop",
+   "category",
+   "product_revision",
+   "product_variant"
+  ],
+  "operations": {
+   "isSearchable": [],
+   "specifications": [],
+   "searchDocument": [],
+   "applyApprovedRevision": [
+    "revision"
+   ]
+  }
+ },
+ "ProductFeedback": {
+  "module": "domain.ProductFeedback",
+  "base": "object",
+  "attributes": [
+   "reviewId",
+   "rating",
+   "comment",
+   "createdAt"
+  ],
+  "associations": [
+   "orderItem"
+  ],
+  "operations": {}
+ },
+ "ProductRevision": {
+  "module": "domain.ProductRevision",
+  "base": "object",
+  "attributes": [
+   "revisionId",
+   "version",
+   "proposedFacts",
+   "variantChanges",
+   "imageReferences",
+   "status",
+   "submittedAt",
+   "reviewReasons",
+   "reviewAt"
+  ],
+  "associations": [
+   "staff_account",
+   "product"
+  ],
+  "operations": {
+   "submit": [
+    "at"
+   ],
+   "recordReview": [
+    "reviewer",
+    "status",
+    "reasons",
+    "at"
+   ]
+  }
+ },
+ "ProductVariant": {
+  "module": "domain.ProductVariant",
+  "base": "object",
+  "attributes": [
+   "variantId",
+   "sku",
+   "skuKey",
+   "optionValues",
+   "price",
+   "saleStatus"
+  ],
+  "associations": [
+   "product",
+   "variant_stock",
+   "cart_item",
+   "order_item"
+  ],
+  "operations": {
+   "isActive": []
+  }
+ },
+ "ReservationItem": {
+  "module": "domain.ReservationItem",
+  "base": "object",
+  "attributes": [
+   "reservationItemId",
+   "quantity",
+   "unitPrice",
+   "skuSnapshot",
+   "nameSnapshot",
+   "optionSnapshot"
+  ],
+  "associations": [
+   "stock_reservation",
+   "order_item",
+   "variantStock"
+  ],
+  "operations": {
+   "lineAmount": []
+  }
+ },
+ "Seller": {
+  "module": "domain.Seller",
+  "base": "object",
+  "attributes": [
+   "sellerId",
+   "businessContactName",
+   "contactName",
+   "status"
+  ],
+  "associations": [
+   "account",
+   "shop"
+  ],
+  "operations": {}
+ },
+ "Shop": {
+  "module": "domain.Shop",
+  "base": "object",
+  "attributes": [
+   "shopId",
+   "shopName",
+   "pickupAddress",
+   "reviewReason",
+   "contactDetail",
+   "status",
+   "createdAt",
+   "saleStatus"
+  ],
+  "associations": [
+   "seller",
+   "stock_reservation",
+   "products",
+   "order"
+  ],
+  "operations": {
+   "canSell": [],
+   "recordReview": [
+    "status",
+    "reason"
+   ]
+  }
+ },
+ "StaffAccount": {
+  "module": "domain.StaffAccount",
+  "base": "object",
+  "attributes": [
+   "staffAccountId",
+   "roleName",
+   "status"
+  ],
+  "associations": [
+   "account",
+   "product_revision"
+  ],
+  "operations": {}
+ },
+ "StockReservation": {
+  "module": "domain.StockReservation",
+  "base": "object",
+  "attributes": [
+   "reservationId",
+   "checkoutRef",
+   "totalMinor",
+   "currency",
+   "status",
+   "createdAt",
+   "expriresAt"
+  ],
+  "associations": [
+   "customer",
+   "payment",
+   "reservation_item",
+   "cart",
+   "shop",
+   "order"
+  ],
+  "operations": {
+   "addItem": [
+    "variant",
+    "stock",
+    "quantity"
+   ],
+   "calculateTotal": [],
+   "isActive": [],
+   "isExpired": [
+    "at"
+   ],
+   "markConfirmed": [
+    "at"
+   ],
+   "markExpired": [
+    "at"
+   ],
+   "markReleased": []
+  }
+ },
+ "SupportCase": {
+  "module": "domain.SupportCase",
+  "base": "object",
+  "attributes": [
+   "supportCaseId",
+   "reason",
+   "evidenceReference",
+   "sellerResponse",
+   "status",
+   "decision",
+   "createdAt"
+  ],
+  "associations": [
+   "order"
+  ],
+  "operations": {
+   "recordSellerResponse": [
+    "response"
+   ],
+   "recordDecision": [
+    "status",
+    "decision"
+   ]
+  }
+ },
+ "VariantStock": {
+  "module": "domain.VariantStock",
+  "base": "object",
+  "attributes": [
+   "stockId",
+   "saleableQty",
+   "heldQty",
+   "committedQty",
+   "updateAt"
+  ],
+  "associations": [
+   "reservationItem",
+   "product_variant"
+  ],
+  "operations": {
+   "availableQuantity": [],
+   "setSaleableQuantity": [
+    "quantity",
+    "at"
+   ],
+   "hold": [
+    "quantity",
+    "at"
+   ],
+   "releaseHold": [
+    "quantity",
+    "at"
+   ],
+   "commitHold": [
+    "quantity",
+    "at"
+   ],
+   "releaseCommitment": [
+    "quantity",
+    "at"
+   ],
+   "consumeCommitment": [
+    "quantity",
+    "at"
+   ]
+  }
+ },
+ "CartRepository": {
+  "module": "infrastructure.CartRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "cartId"
+   ],
+   "findByCustomer": [
+    "customerId"
+   ],
+   "save": [
+    "cart"
+   ],
+   "removePurchasedItems": [
+    "cartId",
+    "items"
+   ]
+  }
+ },
+ "CheckoutContextStore": {
+  "module": "infrastructure.CheckoutContextStore",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "stage": [
+    "checkoutRef",
+    "request"
+   ],
+   "findAccepted": [
+    "checkoutRef"
+   ]
+  }
+ },
+ "Database": {
+  "module": "infrastructure.Database",
+  "base": "object",
+  "attributes": [
+   "path"
+  ],
+  "associations": [],
+  "operations": {
+   "createSchema": [],
+   "execute": [
+    "statement",
+    "parameters"
+   ],
+   "query": [
+    "statement",
+    "parameters"
+   ],
+   "queryOne": [
+    "statement",
+    "parameters"
+   ],
+   "transaction": [
+    "action"
+   ],
+   "close": []
+  }
+ },
+ "KeywordIndex": {
+  "module": "infrastructure.KeywordIndex",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "build": [
+    "products"
+   ],
+   "search": [
+    "terms",
+    "limit"
+   ]
+  }
+ },
+ "MultimodalEncoder": {
+  "module": "infrastructure.MultimodalEncoder",
+  "base": "object",
+  "attributes": [
+   "imageRoot"
+  ],
+  "associations": [],
+  "operations": {
+   "fit": [
+    "products"
+   ],
+   "encodeText": [
+    "text"
+   ],
+   "encodeImage": [
+    "imageFile"
+   ]
+  }
+ },
+ "OrderRepository": {
+  "module": "infrastructure.OrderRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "orderId"
+   ],
+   "findItemById": [
+    "itemId"
+   ],
+   "findByCode": [
+    "orderCode"
+   ],
+   "findByReservationId": [
+    "reservationId"
+   ],
+   "findByRequestReference": [
+    "requestReference"
+   ],
+   "findForShop": [
+    "shopId"
+   ],
+   "findInPeriod": [
+    "fromDate",
+    "toDate"
+   ],
+   "save": [
+    "order"
+   ]
+  }
+ },
+ "PaymentGateway": {
+  "module": "infrastructure.PaymentGateway",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "createSession": [
+    "checkoutRef",
+    "amount",
+    "currency",
+    "method"
+   ],
+   "verifyResult": [
+    "payload",
+    "signature"
+   ]
+  }
+ },
+ "PaymentRepository": {
+  "module": "infrastructure.PaymentRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findByProviderReference": [
+    "reference"
+   ],
+   "findByReservationId": [
+    "reservationId"
+   ],
+   "findAppliedForOrder": [
+    "orderId"
+   ],
+   "findVerifiedInPeriod": [
+    "fromDate",
+    "toDate"
+   ],
+   "save": [
+    "payment"
+   ]
+  }
+ },
+ "PaymentSession": {
+  "module": "infrastructure.PaymentSession",
+  "base": "object",
+  "attributes": [
+   "checkoutRef",
+   "providerReference",
+   "redirectUrl"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "ProductFeedbackRepository": {
+  "module": "infrastructure.ProductFeedbackRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findByOrderItem": [
+    "itemId"
+   ],
+   "save": [
+    "feedback"
+   ]
+  }
+ },
+ "ProductInformationSource": {
+  "module": "infrastructure.ProductInformationSource",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findReferences": [
+    "product",
+    "question"
+   ]
+  }
+ },
+ "ProductRepository": {
+  "module": "infrastructure.ProductRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findSearchable": [],
+   "findByIds": [
+    "ids"
+   ],
+   "findById": [
+    "productId"
+   ],
+   "findVariant": [
+    "variantId"
+   ],
+   "findCategories": [],
+   "save": [
+    "product"
+   ]
+  }
+ },
+ "ProductRevisionRepository": {
+  "module": "infrastructure.ProductRevisionRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "revisionId"
+   ],
+   "findByProduct": [
+    "productId"
+   ],
+   "save": [
+    "revision"
+   ]
+  }
+ },
+ "ProductVectorIndex": {
+  "module": "infrastructure.ProductVectorIndex",
+  "base": "object",
+  "attributes": [
+   "ids",
+   "matrix"
+  ],
+  "associations": [],
+  "operations": {
+   "build": [
+    "products",
+    "vectors"
+   ],
+   "nearest": [
+    "vector",
+    "limit"
+   ]
+  }
+ },
+ "ReportExporter": {
+  "module": "infrastructure.ReportExporter",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "writeCsv": [
+    "outPath",
+    "columns",
+    "values"
+   ]
+  }
+ },
+ "ShopRepository": {
+  "module": "infrastructure.ShopRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "shopId"
+   ],
+   "findBySeller": [
+    "sellerId"
+   ],
+   "save": [
+    "shop"
+   ]
+  }
+ },
+ "SpeechToTextAdapter": {
+  "module": "infrastructure.SpeechToTextAdapter",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "transcribe": [
+    "audioFile"
+   ]
+  }
+ },
+ "StaffAccountRepository": {
+  "module": "infrastructure.StaffAccountRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "staffId"
+   ]
+  }
+ },
+ "StockReservationRepository": {
+  "module": "infrastructure.StockReservationRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "reservationId"
+   ],
+   "findByCheckoutRef": [
+    "checkoutRef"
+   ],
+   "findExpired": [
+    "at"
+   ],
+   "save": [
+    "reservation"
+   ]
+  }
+ },
+ "SupportCaseRepository": {
+  "module": "infrastructure.SupportCaseRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findById": [
+    "caseId"
+   ],
+   "findByOrder": [
+    "orderId"
+   ],
+   "save": [
+    "case"
+   ]
+  }
+ },
+ "VariantStockRepository": {
+  "module": "infrastructure.VariantStockRepository",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "findByVariantId": [
+    "variantId"
+   ],
+   "findByVariantIds": [
+    "variantIds"
+   ],
+   "save": [
+    "stock"
+   ]
+  }
+ },
+ "VerifiedPaymentResult": {
+  "module": "infrastructure.VerifiedPaymentResult",
+  "base": "object",
+  "attributes": [
+   "checkoutRef",
+   "providerReference",
+   "amount",
+   "currency",
+   "status",
+   "verifiedAt"
+  ],
+  "associations": [],
+  "operations": {}
+ },
+ "CartController": {
+  "module": "presentation.controller.CartController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "getCart": [
+    "customerId"
+   ],
+   "addItem": [
+    "customerId",
+    "variantId",
+    "quantity"
+   ],
+   "updateQuantity": [
+    "customerId",
+    "variantId",
+    "quantity"
+   ],
+   "removeItem": [
+    "customerId",
+    "variantId"
+   ]
+  }
+ },
+ "CheckoutController": {
+  "module": "presentation.controller.CheckoutController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "beginCheckout": [
+    "customerId",
+    "request"
+   ],
+   "getCheckout": [
+    "customerId",
+    "checkoutRef"
+   ]
+  }
+ },
+ "GuidanceController": {
+  "module": "presentation.controller.GuidanceController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "askProduct": [
+    "productId",
+    "question"
+   ]
+  }
+ },
+ "ModerationController": {
+  "module": "presentation.controller.ModerationController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "reviewShop": [
+    "staffId",
+    "shopId",
+    "decision",
+    "reason"
+   ],
+   "reviewRevision": [
+    "staffId",
+    "revisionId",
+    "decision",
+    "reason"
+   ],
+   "suspendProduct": [
+    "staffId",
+    "productId",
+    "reason"
+   ]
+  }
+ },
+ "OrderController": {
+  "module": "presentation.controller.OrderController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "viewOrder": [
+    "customerId",
+    "orderCode"
+   ],
+   "listShopOrders": [
+    "sellerId",
+    "shopId"
+   ],
+   "startProcessing": [
+    "sellerId",
+    "orderId"
+   ],
+   "completeOrder": [
+    "sellerId",
+    "orderId"
+   ]
+  }
+ },
+ "PaymentController": {
+  "module": "presentation.controller.PaymentController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "startPayment": [
+    "customerId",
+    "checkoutRef",
+    "method"
+   ],
+   "receiveProviderResult": [
+    "payload",
+    "signature"
+   ]
+  }
+ },
+ "ReportController": {
+  "module": "presentation.controller.ReportController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "viewReport": [
+    "staffId",
+    "query"
+   ],
+   "exportReport": [
+    "staffId",
+    "query"
+   ]
+  }
+ },
+ "SearchController": {
+  "module": "presentation.controller.SearchController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "searchText": [
+    "text",
+    "filters"
+   ],
+   "searchImage": [
+    "imageFile",
+    "filters"
+   ],
+   "transcribeVoice": [
+    "audioFile"
+   ],
+   "viewProduct": [
+    "productId"
+   ],
+   "listCategories": []
+  }
+ },
+ "SellerController": {
+  "module": "presentation.controller.SellerController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "submitShop": [
+    "sellerId",
+    "shop"
+   ],
+   "saveRevision": [
+    "sellerId",
+    "revision"
+   ],
+   "submitRevision": [
+    "sellerId",
+    "revisionId"
+   ],
+   "updateStock": [
+    "sellerId",
+    "variantId",
+    "saleableQty"
+   ]
+  }
+ },
+ "SupportController": {
+  "module": "presentation.controller.SupportController",
+  "base": "object",
+  "attributes": [],
+  "associations": [],
+  "operations": {
+   "openCase": [
+    "customerId",
+    "orderId",
+    "input"
+   ],
+   "respond": [
+    "sellerId",
+    "caseId",
+    "response"
+   ],
+   "decide": [
+    "staffId",
+    "caseId",
+    "decision"
+   ],
+   "submitFeedback": [
+    "customerId",
+    "itemId",
+    "rating",
+    "comment"
+   ]
+  }
+ }
+}

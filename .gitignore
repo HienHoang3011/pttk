@@ -1,0 +1,50 @@
+# Secrets: never commit the real keys. .env.example is the shared template.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data: database, downloaded AI models, exported reports (seed.py and app.py recreate them)
+/var/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Photos uploaded by sellers while the app runs
+/data/images/????????????????????????????????.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Editors and operating systems
+.idea/
+.vscode/
+.claude/
+.github/modernize/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

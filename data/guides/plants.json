@@ -1,0 +1,20 @@
+[
+ {"title": "Northfield Plant Care Guide", "revision": 2, "status": "Approved", "scope": {"kind": "Plant"},
+  "passages": [
+   {"heading": "Watering water", "text": "Check the soil with a finger before watering. Water when the top 3 to 5 cm is dry, let the excess drain, and empty the saucer. Most indoor plants need less water in the cooler months."},
+   {"heading": "Light sun window", "text": "Bright indirect light means a place near a window where the sun does not fall on the leaves. Low light means a room where you can still read during the day without a lamp. No plant in the catalogue grows in complete darkness."},
+   {"heading": "Repotting pot soil mix", "text": "Repot every one to two years, when roots grow out of the drainage holes. Use a pot 2 to 4 cm wider and a well-draining indoor mix."},
+   {"heading": "Yellow leaves problem", "text": "Yellow lower leaves usually mean the soil stays wet for too long. Let the soil dry, check the drainage holes and water less often."}]},
+ {"title": "Northfield Plant Care Guide", "revision": 1, "status": "Approved", "scope": {"kind": "Plant"},
+  "passages": [{"heading": "Watering", "text": "Water all plants every day."}]},
+ {"title": "Snake Plant Sheet", "revision": 1, "status": "Approved", "scope": {"productName": "Snake Plant"},
+  "passages": [
+   {"heading": "Watering water", "text": "Water a snake plant every two to four weeks, after the soil has dried completely. Standing water causes root rot."},
+   {"heading": "Light bedroom low", "text": "A snake plant tolerates low light, including north-facing rooms and bedrooms, but it grows faster in bright indirect light."},
+   {"heading": "Pets cat dog toxic safe", "text": "Snake plants are toxic to cats and dogs if chewed. Keep them out of reach of pets."}]},
+ {"title": "Monstera Sheet", "revision": 3, "status": "Approved", "scope": {"productName": "Monstera Deliciosa"},
+  "passages": [
+   {"heading": "Watering water", "text": "Water a monstera about once a week in warm months and less often in cool months. The top 3 to 5 cm of soil should be dry first."},
+   {"heading": "Support climbing pole", "text": "Monstera is a climber. A moss pole or stake helps it grow upright and form larger split leaves."},
+   {"heading": "Pets cat dog toxic safe", "text": "Monstera is toxic to cats and dogs if chewed."}]}
+]

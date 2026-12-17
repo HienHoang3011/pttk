@@ -1,0 +1,19 @@
+[
+ {"title": "Book Edition Notes", "revision": 1, "status": "Approved", "scope": {"kind": "Book"},
+  "passages": [
+   {"heading": "Edition hardcover paperback format", "text": "The format of the copy you receive is the option you select: hardcover or paperback. The text of both formats is the same within one edition."},
+   {"heading": "ISBN identify", "text": "Use the ISBN to check that you have the edition your course or library asks for."}]},
+ {"title": "USB-C Charging Guide", "revision": 2, "status": "Approved", "scope": {"category": "electronics-power"},
+  "passages": [
+   {"heading": "Laptop charger compatibility watt 65 w", "text": "A USB-C charger works with a laptop that charges over USB-C Power Delivery. Choose a charger with at least the wattage printed on the original laptop charger. A higher wattage is safe, because the laptop draws only what it needs."},
+   {"heading": "Cable", "text": "Charging above 60 W needs a USB-C cable rated for 5 A."}]},
+ {"title": "Headphone Guide", "revision": 1, "status": "Approved", "scope": {"category": "electronics-audio"},
+  "passages": [
+   {"heading": "Pairing bluetooth phone laptop compatibility", "text": "Hold the power button for five seconds until the light blinks, then choose the headphones in the Bluetooth menu of your phone or laptop."},
+   {"heading": "Noise cancelling", "text": "Active noise cancelling reduces steady sounds such as engines and fans. It does not remove voices completely."}]},
+ {"title": "Furniture Assembly Guide", "revision": 1, "status": "Approved", "scope": {"kind": "Furniture"},
+  "passages": [
+   {"heading": "Assembly tool assemble", "text": "Where assembly is required, the box contains the screws and a hex key. The listing names any other tool you need. Tighten all screws only after every part is in place."},
+   {"heading": "Cleaning care wood oak", "text": "Wipe wooden surfaces with a damp cloth and dry them at once. Keep solid wood away from heaters and direct sun."},
+   {"heading": "Space measure width depth", "text": "Measure the room, the doorways and the stairs before ordering, and leave at least 60 cm in front of a desk for a chair."}]}
+]

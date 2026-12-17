@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandbox payment provider</title><link rel="stylesheet" href="/app.css"></head>
+<body class="provider"><main class="panel">
+<p class="tag warn">Sandbox, no money moves</p>
+<h1>Pay {{amount}} {{currency}}</h1>
+<dl class="facts"><div><dt>Method</dt><dd>{{method}}</dd></div><div><dt>Payment reference</dt><dd>{{providerReference}}</dd></div>
+<div><dt>Checkout</dt><dd>{{checkoutRef}}</dd></div></dl>
+<p>This page stands in for the payment provider. Choose the result it sends back to Northfield.</p>
+<form method="post" class="stack">
+<button class="primary" name="outcome" value="approve">Approve payment</button>
+<button name="outcome" value="decline">Decline payment</button>
+<button name="outcome" value="pending">Leave it pending</button>
+<button name="outcome" value="wrong-amount">Approve a different amount</button>
+</form></main></body></html>

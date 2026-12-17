@@ -1,0 +1,14 @@
+[
+ {"title": "Cacti and Succulents Guide", "revision": 1, "status": "Approved", "scope": {"category": "plant-succulent"},
+  "passages": [
+   {"heading": "Watering water", "text": "Let the soil dry out completely between waterings. In winter, once a month is enough for most cacti and succulents."},
+   {"heading": "Light sun window", "text": "Place succulents within one metre of the brightest window. Long, pale stems mean the plant needs more light."},
+   {"heading": "Soil pot drainage", "text": "Use a gritty cactus mix and a pot with a drainage hole."}]},
+ {"title": "Electronics Warranty and Safety Notes", "revision": 1, "status": "Approved", "scope": {"kind": "Electronics"},
+  "passages": [
+   {"heading": "Warranty repair claim", "text": "The warranty period is stated in the listing and starts on the purchase date. It covers manufacturing faults. It does not cover drops or water damage."},
+   {"heading": "Battery charging safe", "text": "Charge devices on a hard surface and use a charger with the voltage printed on the device. Stop using a battery that swells."}]},
+ {"title": "Lighting Guide", "revision": 1, "status": "Approved", "scope": {"category": "electronics-lighting"},
+  "passages": [
+   {"heading": "Reading light colour warm cool", "text": "Cool light of 4000 K helps with focused work. Warm light of 2700 K is more restful in the evening."}]}
+]

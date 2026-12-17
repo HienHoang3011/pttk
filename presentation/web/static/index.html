@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northfield Marketplace</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#/"><img src="/icon.svg" alt="" width="28" height="28">Northfield</a>
+    <form class="search" id="search" role="search">
+      <input id="q" name="q" type="search" maxlength="300" autocomplete="off" aria-label="Search products"
+             placeholder="Try “plant for a dark bedroom”">
+      <button type="button" class="icon" id="voice" aria-label="Search by voice" title="Search by voice">
+        <svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3ZM5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <button type="button" class="icon" id="photo" aria-label="Search by photo" title="Search by photo">
+        <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/></svg></button>
+      <input type="file" id="photo-file" accept="image/jpeg,image/png,image/webp" hidden>
+      <button class="primary">Search</button>
+    </form>
+    <nav id="account" class="account" aria-label="Account"></nav>
+  </div>
+  <div class="wrap"><p id="search-note" class="search-note" role="status" hidden></p></div>
+</header>
+<nav id="work" class="work" aria-label="Workspace" hidden></nav>
+<main id="main" class="wrap" tabindex="-1"></main>
+<nav id="tabs" class="tabs" aria-label="Main" hidden></nav>
+<footer class="foot"><div class="wrap">Northfield Marketplace. Demonstration system: payments use a sandbox and no money moves.</div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"></dialog>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
